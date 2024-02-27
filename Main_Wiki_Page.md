@@ -19,3 +19,5 @@ With the the purpose of using vectors I new it would be easier to add and remove
 ![](https://github.com/danielo83996/Ortega_AddressBook/blob/main/findFuncWorks.png)
 # Section E: Commit History
 ![](https://github.com/danielo83996/Ortega_AddressBook/blob/main/repositoriyCommits.png)
+# Section F: 
+[Link](https://youtu.be/TG1KLSO0A3I)
