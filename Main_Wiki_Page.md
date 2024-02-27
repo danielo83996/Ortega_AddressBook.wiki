@@ -4,7 +4,7 @@ the way my program works is I it makes a call to a function called initaddressbo
 ## A.1)State of System
 With the the purpose of using vectors I new it would be easier to add and remove elements in it, having a time complexity of O(1), however the down side of it was finding a printing out the list since that had a time complexity of O(n) needing to go through all elements to print it out. Despite the downsides, the efficieny gained from constant addition is better since I knew for the program I would allow duplicates so I would not be traversign through the list as much as someone who might delete duplicates, and for most of the data strucutres it takes O(n) to traverse through the entire list to outprint it.
 # **Section B: JavaDoc URL**
-[My JavaDoc](https://www.jetbrains.com/help/idea/2023.3/viewing-structure-and-hierarchy-of-the-source-code.html)
+[My JavaDoc](https://danielo83996.github.io/DanielJavaDoc.github.io/address/package-summary.html)
 # Section C: UML/Design
 ![](https://github.com/danielo83996/Ortega_AddressBook/blob/main/AdressEntry.png)
 # Section D: Working Screenshots:
